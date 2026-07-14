@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BroKit Properties | Find Homes, Plots, Fields &amp; Shops</title>
+<meta name="description" content="BroKit Properties is a modern real estate platform to buy, sell, and rent homes, plots, agricultural fields, and commercial shops with verified dealers and 24x7 support." />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Floating Background Shapes -->
+<div class="bg-fx" aria-hidden="true">
+  <span class="blob blob-1"></span>
+  <span class="blob blob-2"></span>
+  <span class="blob blob-3"></span>
+  <span class="bubble b1"></span>
+  <span class="bubble b2"></span>
+  <span class="bubble b3"></span>
+  <span class="bubble b4"></span>
+  <span class="grid-overlay"></span>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner container">
+    <a href="#home" class="brand" aria-label="BrajWas Properties">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 11.5 12 4l9 7.5"></path>
+          <path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"></path>
+        </svg>
+      </span>
+      <span class="brand-name">BrajWas <em>Properties</em></span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active" data-nav>Home</a>
+      <a href="#properties" class="nav-link" data-nav>Properties</a>
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#services" class="nav-link" data-nav>Services</a>
+      <a href="#testimonials" class="nav-link" data-nav>Testimonials</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Trusted by 500+ families &amp; investors</p>
+      <h1 class="hero-title reveal">
+        Find Your <span class="text-gradient">Dream Property</span> Today
+      </h1>
+      <p class="hero-subtitle reveal">
+        A professional property platform where you can buy, sell, or rent homes, plots, agricultural fields, and commercial shops — with verified listings and dealers you can trust.
+      </p>
+      <div class="hero-buttons reveal">
+        <a href="#properties" class="btn btn-primary" data-ripple>Explore Properties</a>
+        <a href="#contact" class="btn btn-outline" data-ripple>Contact Now</a>
+      </div>
+
+      <div class="hero-search reveal" data-ripple>
+        <span class="search-typed" id="typedSearch"></span><span class="caret">|</span>
+      </div>
+    </div>
+
+    <!-- Signature element: animated city skyline horizon -->
+    <svg class="skyline" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path class="skyline-path" d="M0,220 L0,150 L40,150 L40,110 L80,110 L80,150 L130,150 L130,70 L150,70 L150,50 L170,50 L170,70 L190,70 L190,150 L240,150 L240,100 L260,100 L260,80 L300,80 L300,100 L320,100 L320,150 L380,150 L380,60 L410,60 L410,40 L440,40 L440,60 L470,60 L470,150 L520,150 L520,120 L560,120 L560,150 L620,150 L620,90 L640,90 L640,70 L680,70 L680,90 L700,90 L700,150 L760,150 L760,30 L800,30 L800,20 L820,20 L820,30 L840,30 L840,150 L900,150 L900,110 L940,110 L940,150 L1000,150 L1000,80 L1030,80 L1030,60 L1060,60 L1060,80 L1090,80 L1090,150 L1150,150 L1150,100 L1190,100 L1190,150 L1250,150 L1250,50 L1280,50 L1280,30 L1310,30 L1310,50 L1340,50 L1340,150 L1400,150 L1400,120 L1440,120 L1440,220 Z"></path>
+    </svg>
+  </section>
+
+  <!-- ================= PROPERTY CATEGORIES ================= -->
+  <section class="section" id="categories">
+    <div class="container">
+      <p class="section-eyebrow reveal">What are you looking for</p>
+      <h2 class="section-title reveal">Our Properties</h2>
+      <p class="section-sub reveal">Four ways to find the right piece of ground — pick a category to begin.</p>
+
+      <div class="cat-grid">
+         <article class="cat-card glass reveal" data-tilt>
+          <span class="cat-icon">🏡</span>
+          <h3>Plot</h3>
+          <p>Clear-titled residential plots, ready for approval and construction.</p>
+          <a href="#properties" class="cat-link">Explore <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="cat-card glass reveal" data-tilt>
+          <span class="cat-icon">🌾</span>
+          <h3>Agricultural Field</h3>
+          <p>Fertile farmland with irrigation access, ideal for farming or long-term holding.</p>
+          <a href="#properties" class="cat-link">Explore <span aria-hidden="true">→</span></a>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED PROPERTIES ================= -->
+  <section class="section section-alt" id="properties">
+    <div class="container">
+      <p class="section-eyebrow reveal">Handpicked listings</p>
+      <h2 class="section-title reveal">Featured Properties</h2>
+      <p class="section-sub reveal">A snapshot of what's currently available across our top locations.</p>
+
+      <div class="prop-grid" id="propGrid">
+        <!-- Property cards injected/rendered here (also present statically for no-js/SEO) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="section" id="why">
+    <div class="container">
+      <p class="section-eyebrow reveal">Why BroKit</p>
+      <h2 class="section-title reveal">Why Choose Us</h2>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <span class="why-icon">✅</span>
+          <h3>Verified Properties</h3>
+          <p>Every listing is physically checked and document-verified before it goes live.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">🤝</span>
+          <h3>Trusted Dealers</h3>
+          <p>We work only with background-checked, licensed local dealers.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">💰</span>
+          <h3>Affordable Prices</h3>
+          <p>Transparent, negotiation-friendly pricing with no hidden charges.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">📞</span>
+          <h3>24×7 Support</h3>
+          <p>Our team is reachable any time you need help, before or after the deal.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">⚖️</span>
+          <h3>Legal Assistance</h3>
+          <p>End-to-end help with paperwork, registry, and title verification.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-icon">📍</span>
+          <h3>Best Locations</h3>
+          <p>Curated properties in the most promising and well-connected areas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <div class="about-img-placeholder glass">
+          <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18"></path><path d="M5 21V9l7-5 7 5v12"></path><path d="M9 21v-6h6v6"></path></svg>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <p class="section-eyebrow">About BroKit</p>
+        <h2 class="section-title left">Property Deals, Handled With Care</h2>
+        <p class="about-text">
+          BroKit Properties started with a simple idea: finding or selling property shouldn't feel confusing or risky. Today we connect buyers, sellers, and renters with verified listings across homes, plots, farmland, and commercial shops — backed by a local team that knows every street it lists.
+        </p>
+        <div class="about-mv">
+          <div class="mv-item">
+            <h4>Our Mission</h4>
+            <p>Make every property transaction transparent, fast, and stress-free.</p>
+          </div>
+          <div class="mv-item">
+            <h4>Our Vision</h4>
+            <p>Become the most trusted property partner in every city we serve.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="section-eyebrow reveal">What we do</p>
+      <h2 class="section-title reveal">Our Services</h2>
+
+      <div class="services-grid">
+        <div class="service-card glass reveal">
+          <span class="service-icon">🏘️</span>
+          <h3>Buy Property</h3>
+          <p>Browse verified homes, plots, and shops matched to your budget.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <span class="service-icon">💼</span>
+          <h3>Sell Property</h3>
+          <p>List your property and reach serious, pre-verified buyers fast.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <span class="service-icon">🔑</span>
+          <h3>Rent Property</h3>
+          <p>Find tenants or homes on rent with flexible, hassle-free agreements.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <span class="service-icon">📈</span>
+          <h3>Investment Consulting</h3>
+          <p>Data-backed advice on where and when to invest for best returns.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <span class="service-icon">📄</span>
+          <h3>Documentation Support</h3>
+          <p>Registry, mutation, and title paperwork handled by our legal team.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <span class="service-icon">📊</span>
+          <h3>Property Valuation</h3>
+          <p>Accurate, market-based valuation before you buy or sell.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATISTICS ================= -->
+  <section class="section stats-section section-alt" id="stats">
+    <div class="container stats-grid">
+      <div class="stat-item reveal">
+        <span class="stat-num" data-count="500" data-suffix="+">0</span>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-count="150" data-suffix="+">0</span>
+        <p>Properties Sold</p>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-count="50" data-suffix="+">0</span>
+        <p>Cities Covered</p>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-count="10" data-suffix="+">0</span>
+        <p>Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <p class="section-eyebrow reveal">Client stories</p>
+      <h2 class="section-title reveal">Testimonials</h2>
+
+      <div class="testi-grid">
+        <div class="testi-card glass reveal">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"BroKit helped us find a plot in under three weeks — verification and registry were sorted without a single headache."</p>
+          <div class="testi-person">
+            <span class="avatar" aria-hidden="true">HB</span>
+            <div>
+              <strong>Himanshu Bhardwaj</strong>
+              <span>Flat buyer, Goverdhan</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card glass reveal">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Sold our shop at a fair price within a month. The team's valuation report gave us real negotiating confidence."</p>
+          <div class="testi-person">
+            <span class="avatar" aria-hidden="true">SP</span>
+            <div>
+              <strong>Satyprakash Sharma</strong>
+              <span>Agricultural Land buyer, Deeg</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card glass reveal">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Renting out our farmland always felt risky until BroKit drafted a proper agreement and found a reliable tenant."</p>
+          <div class="testi-person">
+            <span class="avatar" aria-hidden="true">Kd</span>
+            <div>
+              <strong>Keshav Dev</strong>
+              <span>Field + Plot,Barasana</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-form-wrap glass reveal">
+        <p class="section-eyebrow">Get in touch</p>
+        <h2 class="section-title left">Contact Us</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="navneetsharma001982@gmail.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fphone">Phone</label>
+              <input type="tel" id="fphone" name="phone" placeholder="+91 9873307924" required />
+            </div>
+            <div class="form-group">
+              <label for="ftype">Property Type</label>
+              <select id="ftype" name="propertyType" required>
+                <option value="" disabled selected>Select type</option>
+                <option>Home / Flat</option>
+                <option>Plot</option>
+                <option>Agricultural Field</option>
+                <option>Shop</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" rows="4" placeholder="Tell us what you're looking for..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" data-ripple>Submit</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="contact-info reveal">
+        <div class="info-card glass">
+          <span class="info-icon">📞</span>
+          <div><strong>Phone</strong><p>+91 9873307924</p></div>
+        </div>
+        <div class="info-card glass">
+          <span class="info-icon">✉️</span>
+          <div><strong>Email</strong><p>navneetsharma001982@gmail.com</p></div>
+        </div>
+        <div class="info-card glass">
+          <span class="info-icon">🏢</span>
+          <div><strong>Office</strong><p>Deeg Road, Goverdhan, Mathura, Up, 281502</p></div>
+        </div>
+        <div class="map-placeholder glass" role="img" aria-label="Map showing office location">
+          <span>🗺️ Google Map Placeholder</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11.5 12 4l9 7.5"></path>
+            <path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"></path>
+          </svg>
+        </span>
+        <span class="brand-name">BrajWas <em>Properties</em></span>
+      </a>
+      <p>Buy, sell, and rent property with confidence.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Property Categories</h4>
+      <a href="#properties">Home / Flat</a>
+      <a href="#properties">Plot</a>
+      <a href="#properties">Agricultural Field</a>
+      <a href="#properties">Shop</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom container">
+    <p>&copy; <span id="year"></span> BrajWas Properties. All rights reserved |Developed By Himanshu Bhardwaj|.</p>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/919873307924?text=Hi%20BrajWas Properties%2C%20I%20am%20interested%20in%20a%20property." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.35.65 4.55 1.78 6.43L4 29l7.73-1.73a11.96 11.96 0 0 0 4.29.8c6.62 0 12.02-5.4 12.02-12.02C28.04 8.4 22.64 3 16.02 3zm0 21.9c-1.5 0-2.96-.4-4.24-1.16l-.3-.18-4.58 1.03 1.04-4.46-.2-.32a9.88 9.88 0 0 1-1.52-5.29c0-5.47 4.45-9.92 9.9-9.92 5.46 0 9.9 4.45 9.9 9.92 0 5.47-4.44 9.38-9.99 9.38zm5.44-7.4c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.08-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5 0 1.47 1.08 2.9 1.23 3.1.15.2 2.12 3.24 5.15 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.28-.2-.58-.35z"/></svg>
+  <span class="wa-pulse" aria-hidden="true"></span>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
